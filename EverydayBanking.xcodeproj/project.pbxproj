@@ -1,0 +1,346 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2179AB9971D046A65EEB2F46 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7878B7EB9CA74FB9825876AE /* LoginView.swift */; };
+		25C3486C2DEDB0714C06392C /* EverydayBankingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B46CD6BEAF9FF87E0329D3 /* EverydayBankingApp.swift */; };
+		2F6AA69E9374A630D0A1DF7B /* BankingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF0D64F2ACDB41C871A01A87 /* BankingViewModel.swift */; };
+		3FA190F13953B1CB23308016 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE094E3EC8511DFA84218CE8 /* Transaction.swift */; };
+		4D6D422660FD7BB89EE7AFBF /* Account.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAE15634536CEE445453CF14 /* Account.swift */; };
+		7176E6D77624FB6BCF0B9C79 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD04F576E1E236CC52CDD200 /* DashboardView.swift */; };
+		990F103DCE779B2BADA4E98D /* TransactionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D192DFA2333B8C5F12E90A9D /* TransactionsView.swift */; };
+		D58FF2299A135D8A3B1A5EDB /* TransferView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F78D6DA3C336D8BB856954F /* TransferView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		23FE1BFC392280B750E8544E /* EverydayBanking.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = EverydayBanking.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7878B7EB9CA74FB9825876AE /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		7F78D6DA3C336D8BB856954F /* TransferView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferView.swift; sourceTree = "<group>"; };
+		9C064781D2AA79B42CD21645 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		BF0D64F2ACDB41C871A01A87 /* BankingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankingViewModel.swift; sourceTree = "<group>"; };
+		CAE15634536CEE445453CF14 /* Account.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account.swift; sourceTree = "<group>"; };
+		CD04F576E1E236CC52CDD200 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		CE094E3EC8511DFA84218CE8 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		D192DFA2333B8C5F12E90A9D /* TransactionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionsView.swift; sourceTree = "<group>"; };
+		F5B46CD6BEAF9FF87E0329D3 /* EverydayBankingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EverydayBankingApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		03057DB071D27AFC670704F2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CAE15634536CEE445453CF14 /* Account.swift */,
+				CE094E3EC8511DFA84218CE8 /* Transaction.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		43B0D3D8B8D417AE70FA7977 /* EverydayBanking */ = {
+			isa = PBXGroup;
+			children = (
+				9C064781D2AA79B42CD21645 /* Info.plist */,
+				8BB2DD77C4AF06D9517F71CB /* App */,
+				03057DB071D27AFC670704F2 /* Models */,
+				6EAD3233057DA4DD4049CD61 /* ViewModels */,
+				5A78B58A16664AFA129E99DC /* Views */,
+			);
+			path = EverydayBanking;
+			sourceTree = "<group>";
+		};
+		50E12738100C5911E84C1343 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				23FE1BFC392280B750E8544E /* EverydayBanking.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5A78B58A16664AFA129E99DC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CD04F576E1E236CC52CDD200 /* DashboardView.swift */,
+				7878B7EB9CA74FB9825876AE /* LoginView.swift */,
+				D192DFA2333B8C5F12E90A9D /* TransactionsView.swift */,
+				7F78D6DA3C336D8BB856954F /* TransferView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6EAD3233057DA4DD4049CD61 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BF0D64F2ACDB41C871A01A87 /* BankingViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		709850D0A32B841BE0E4EC9E = {
+			isa = PBXGroup;
+			children = (
+				43B0D3D8B8D417AE70FA7977 /* EverydayBanking */,
+				50E12738100C5911E84C1343 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8BB2DD77C4AF06D9517F71CB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F5B46CD6BEAF9FF87E0329D3 /* EverydayBankingApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EAC28D539524E89F0B74079E /* EverydayBanking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C5F19230B1327B555C722AE /* Build configuration list for PBXNativeTarget "EverydayBanking" */;
+			buildPhases = (
+				0E4426545E87461C8842B8AD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EverydayBanking;
+			packageProductDependencies = (
+			);
+			productName = EverydayBanking;
+			productReference = 23FE1BFC392280B750E8544E /* EverydayBanking.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		13405C58291032B074FAD5D3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = EC8ABB5CE056F574D6C9A300 /* Build configuration list for PBXProject "EverydayBanking" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 709850D0A32B841BE0E4EC9E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 50E12738100C5911E84C1343 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EAC28D539524E89F0B74079E /* EverydayBanking */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0E4426545E87461C8842B8AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D6D422660FD7BB89EE7AFBF /* Account.swift in Sources */,
+				2F6AA69E9374A630D0A1DF7B /* BankingViewModel.swift in Sources */,
+				7176E6D77624FB6BCF0B9C79 /* DashboardView.swift in Sources */,
+				25C3486C2DEDB0714C06392C /* EverydayBankingApp.swift in Sources */,
+				2179AB9971D046A65EEB2F46 /* LoginView.swift in Sources */,
+				3FA190F13953B1CB23308016 /* Transaction.swift in Sources */,
+				990F103DCE779B2BADA4E98D /* TransactionsView.swift in Sources */,
+				D58FF2299A135D8A3B1A5EDB /* TransferView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		374F5705F4DB4C3BCDE74DA2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8BDA19BD9711C48788A9127B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = EverydayBanking/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.everydaybank.EverydayBanking;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C8DE1C96450791E88036BA59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F227AE7342422BBCCD27ABD6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = EverydayBanking/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.everydaybank.EverydayBanking;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8C5F19230B1327B555C722AE /* Build configuration list for PBXNativeTarget "EverydayBanking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F227AE7342422BBCCD27ABD6 /* Debug */,
+				8BDA19BD9711C48788A9127B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EC8ABB5CE056F574D6C9A300 /* Build configuration list for PBXProject "EverydayBanking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C8DE1C96450791E88036BA59 /* Debug */,
+				374F5705F4DB4C3BCDE74DA2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 13405C58291032B074FAD5D3 /* Project object */;
+}

@@ -1,0 +1,19 @@
+name: EverydayBanking
+options:
+  bundleIdPrefix: com.everydaybank
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15"
+
+targets:
+  EverydayBanking:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: EverydayBanking
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.everydaybank.EverydayBanking
+        SWIFT_VERSION: "5.9"
+        INFOPLIST_FILE: EverydayBanking/Info.plist
