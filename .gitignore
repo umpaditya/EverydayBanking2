@@ -1,16 +1,53 @@
 # Xcode
-*.xcodeproj/xcuserdata/
-*.xcworkspace/xcuserdata/
-*.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+*.pbxuser
+*.perspectivev3
+*.xcworkspace
+!EverydayBanking.xcodeproj/project.xcworkspace/
+xcuserdata/
+*.xccheckout
+*.moved-aside
 DerivedData/
-build/
+*.hmap
 *.ipa
-*.dSYM.zip
-*.dSYM
+
+# Xcode build products
+build/
+*.o
+*.LinkFileList
+*.hmap
+*.xcconfig
 
 # Swift Package Manager
 .build/
+*.xcodeproj/package.xcworkspace
 .swiftpm/
 
-# macOS
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build
+
+# OS X
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Environment
+.env
+.env.local
